@@ -1,3 +1,4 @@
+use rtd_learn::add_item;
 fn main() {
-    println!("Hello, world!");
+    add_item();
 }
